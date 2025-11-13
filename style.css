@@ -1,0 +1,13 @@
+body {
+    background-color: #cee1f2;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 22px;
+    color: #333333;
+}
+#output {
+    background-color: #ffffff;
+    border: 2px solid #4a90e2;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
